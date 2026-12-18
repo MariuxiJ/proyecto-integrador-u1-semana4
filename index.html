@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestión de Inventario — Semana 4</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="encabezado-sitio py-3">
+    <div class="container">
+      <h1 class="mb-2">Sistema de gestión de inventario</h1>
+      <nav class="navbar navbar-expand-lg navbar-dark px-0" aria-label="Navegación principal">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios y Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contactanos</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <section id="inicio" class="bloque-seccion p-3 m-3 text-center">
+      <h2 class="mb-3">Inicio</h2>
+      <p class="lead">Plataforma web diseñada para controlar, rastrear y organizar productos e inventario de forma ordenada y accesible desde el navegador.</p>
+      <div class="d-flex justify-content-center gap-2 flex-wrap mt-3">
+        <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+        <a href="#contacto" class="btn btn-outline-primary">Contactanos</a>
+      </div>
+    </section>
+
+    <section id="quienes-somos" class="bloque-seccion p-3 m-3">
+      <h2 class="mb-3">Quiénes Somos</h2>
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-md-7">
+          <p>
+            Nuestro proyecto nace como una propuesta de aplicación web orientada a facilitar el control de existencias, el registro de entradas y salidas de mercancía y la organización de productos para emprendimientos y pequeños negocios que buscan reemplazar hojas de cálculo dispersas o procesos manuales propensos a errores. A través de una interfaz clara y estructurada con estándares modernos de desarrollo web, este sistema busca centralizar la información del almacén, mejorar la trazabilidad de cada artículo y ofrecer una consulta rápida del estado del stock. Conforme avance el proyecto integrador de la asignatura, esta plataforma incorporará mayor interactividad, estilos visuales y conexión con bases de datos para brindar una solución práctica, confiable y adaptable a las necesidades reales de gestión.
+          </p>
+        </div>
+        <div class="col-12 col-md-5 text-center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ97tn5m7L77LPikaDEB9gaUSH8N4dJIL_L2yv8eulbw&s=10" alt="Almacén organizado con estanterías para control de inventario" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="bloque-seccion p-3 m-3">
+      <h2 class="mb-3">Servicios o Productos</h2>
+      <div class="row g-3 mb-4">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card tarjeta-servicio h-100 p-2">
+            <div class="card-body">
+              <h3 class="h6 card-title">Clasificación</h3>
+              <p class="card-text small">Registro y clasificación de productos por categorías.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card tarjeta-servicio h-100 p-2">
+            <div class="card-body">
+              <h3 class="h6 card-title">Entradas y salidas</h3>
+              <p class="card-text small">Control de entradas y salidas de stock.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card tarjeta-servicio h-100 p-2">
+            <div class="card-body">
+              <h3 class="h6 card-title">Disponibilidad</h3>
+              <p class="card-text small">Consulta rápida de disponibilidad y existencias.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card tarjeta-servicio h-100 p-2">
+            <div class="card-body">
+              <h3 class="h6 card-title">Reportes</h3>
+              <p class="card-text small">Reportes básicos de movimiento de inventario.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="mb-4">
+        <li>Registro y clasificación de productos por categorías</li>
+        <li>Control de entradas y salidas de stock</li>
+        <li>Consulta rápida de disponibilidad y existencias</li>
+        <li>Reportes básicos de movimiento de inventario</li>
+      </ul>
+
+      <article class="mb-4 p-3 border rounded bg-light">
+        <h3 class="h5">Novedad del proyecto: diseño responsivo con CSS3 y Bootstrap</h3>
+        <p class="mb-0">En este avance se reestructura el sitio web de la Semana 3 conservando su semántica HTML5 y sumando estilos CSS3 personalizados, diseño adaptable y componentes de Bootstrap.</p>
+      </article>
+
+      <h3 class="h5 mb-2">Video de referencia sobre gestión de inventario</h3>
+      <div class="ratio ratio-16x9">
+        <iframe
+          src="https://www.youtube.com/embed/UzYsC6Y2q6A"
+          title="Creación de sistema web de inventario"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section id="contacto" class="bloque-seccion p-3 m-3">
+      <h2 class="mb-3">Contacto</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@inventarioweb.ec">contacto@inventarioweb.ec</a></p>
+          <p><strong>Teléfono:</strong> +593 99 000 0000</p>
+          <p><strong>Dirección:</strong> Catacocha, Loja, Ecuador</p>
+          <div class="d-flex gap-2 flex-wrap mt-3">
+            <a href="mailto:contacto@inventarioweb.ec" class="btn btn-primary btn-sm">Enviar correo</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">GitHub</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">LinkedIn</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="nombre" name="nombre" required>
+            </div>
+            <div class="mb-3">
+              <label for="correo" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="correo" name="correo" required>
+            </div>
+            <div class="mb-3">
+              <label for="asunto" class="form-label">Asunto</label>
+              <input type="text" class="form-control" id="asunto" name="asunto" required>
+            </div>
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <aside class="barra-complementaria p-3 m-3">
+      <h2 class="h5">Información complementaria</h2>
+      <p class="mb-1"><strong>Horario de atención:</strong> Lunes a viernes, de 08:00 a 22:00 Sábado y Domingo, de 08:00 a 20:00.</p>
+      <p class="mb-0"><strong>Aviso:</strong> Prototipo académico en desarrollo continuo para la asignatura Desarrollo de Aplicaciones Web.</p>
+    </aside>
+  </main>
+
+  <footer class="pie-sitio py-3 text-center">
+    <div class="container">
+      <p class="mb-0">Desarrollado por Mariuxi Shingre Carrion, Alison Chilan Ctagua, Rosa Salinas Castro — Asignatura: Desarrollo de Aplicaciones Web — Año: 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
